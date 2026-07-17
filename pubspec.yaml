@@ -1,0 +1,40 @@
+name: untitled2
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.5.0
+  provider: ^6.1.5
+  cached_network_image: ^3.4.1
+  shared_preferences: ^2.5.3
+  smooth_page_indicator: ^1.2.0+3
+  carousel_slider: ^5.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^6.0.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assetes/icons/shopsy.jpg"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assetes/icons/shopsy.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assetes/images/
+    - assetes/icons/
+    - assetes/logoes/
